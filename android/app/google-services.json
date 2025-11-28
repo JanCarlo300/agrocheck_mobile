@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "723349825054",
+    "project_id": "agrocheck-mobile",
+    "storage_bucket": "agrocheck-mobile.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:723349825054:android:7593701ec5e7317b49b00f",
+        "android_client_info": {
+          "package_name": "com.example.agrocheck_mobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAyhk1eunngQBYk1V5G7dhC2U-B30i5vDg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
